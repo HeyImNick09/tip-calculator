@@ -1,0 +1,202 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #2c7a4b, #4ade80);
+    color: white;
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+header h1 {
+    font-size: 1.6rem;
+    margin-bottom: 0.25rem;
+}
+
+header p {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+/* Main */
+main {
+    flex: 1;
+    padding: 1rem;
+}
+
+.calculator {
+    background: white;
+    border-radius: 12px;
+    padding: 1.25rem;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* Input Groups */
+.input-group {
+    margin-bottom: 1.25rem;
+}
+
+.input-group label {
+    display: block;
+    font-weight: 600;
+    font-size: 0.85rem;
+    margin-bottom: 0.5rem;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 0.75rem;
+    font-size: 1.1rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.input-group input:focus {
+    border-color: #4ade80;
+}
+
+/* Tip Buttons */
+.tip-buttons {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.tip-btn {
+    flex: 1;
+    min-width: 50px;
+    padding: 0.6rem 0.25rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    background: white;
+    color: #333;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.tip-btn:hover {
+    border-color: #4ade80;
+    background: #f0fdf4;
+}
+
+.tip-btn.active {
+    background: #2c7a4b;
+    color: white;
+    border-color: #2c7a4b;
+}
+
+/* Results */
+.results {
+    background: #f8faf9;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1.25rem;
+}
+
+.result-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 0;
+    font-size: 1rem;
+}
+
+.result-row + .result-row {
+    border-top: 1px solid #e8e8e8;
+}
+
+.result-row.highlight {
+    font-weight: 700;
+    font-size: 1.15rem;
+    color: #2c7a4b;
+}
+
+/* Reset Button */
+.reset-btn {
+    width: 100%;
+    padding: 0.75rem;
+    font-size: 1rem;
+    font-weight: 600;
+    background: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.reset-btn:hover {
+    background: #dc2626;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.8rem;
+    color: #999;
+}
+
+/* ===== Media Query for larger screens ===== */
+@media screen and (min-width: 768px) {
+    header {
+        padding: 2rem 1rem;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    header p {
+        font-size: 1rem;
+    }
+
+    main {
+        padding: 2rem;
+    }
+
+    .calculator {
+        padding: 2rem;
+    }
+
+    .input-group input {
+        padding: 0.85rem;
+        font-size: 1.2rem;
+    }
+
+    .tip-btn {
+        padding: 0.75rem 0.5rem;
+        font-size: 1rem;
+    }
+
+    .result-row {
+        font-size: 1.1rem;
+    }
+
+    .result-row.highlight {
+        font-size: 1.3rem;
+    }
+}
